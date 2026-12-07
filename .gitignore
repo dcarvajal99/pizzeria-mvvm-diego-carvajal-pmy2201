@@ -1,0 +1,14 @@
+# Solo se publica la entrega: el proyecto y las capturas.
+# Los documentos del curso (guía, instrucciones y pauta) y el ZIP quedan fuera.
+/*
+!/.gitignore
+!/PizzeriaApp/
+!/capturas/
+
+# Archivos de compilación de cada módulo (en este equipo son enlaces al disco externo)
+build
+.gradle
+.kotlin
+.idea
+local.properties
+.DS_Store

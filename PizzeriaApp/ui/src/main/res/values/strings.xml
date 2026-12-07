@@ -1,0 +1,10 @@
+<resources>
+    <string name="titulo_app">Pizzería Kotlin</string>
+    <string name="mensaje_bienvenida">Bienvenidos a la mejor pizzería de la ciudad</string>
+    <string name="titulo_resumen">Resumen de la pizzería</string>
+    <string name="titulo_registrar_cliente">Registrar cliente</string>
+    <string name="titulo_nuevo_pedido">Nuevo pedido</string>
+    <string name="titulo_clientes">Clientes registrados</string>
+    <string name="titulo_pedidos">Pedidos realizados</string>
+    <string name="titulo_carta">Nuestra carta</string>
+</resources>
